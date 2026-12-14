@@ -1,24 +1,29 @@
-markdown
-# KRIMINESA-OS – Official Creator & Identity Verification
+========================================================================
+CREATOR, DEVELOPER & SYSADMIN IDENTITY VERIFICATION PROOF
+========================================================================
 
-This repository contains the cryptographic proof of authorship for **KRIMINESA-OS / Kriminesa File System (KFS)** (`kfs-admin`) and verifies ownership of the official accounts belonging to **kriminesa**.
+Project:      KRIMINESA-OS / Kriminesa File System (KFS)
+Creator:      kriminesa / kriminesa-at
+Role:         Developer, Creator & System Administrator (Google Cloud / GCP, VMware)
+Date:         2026-12-14
 
-## Verified Accounts
+I hereby confirm that I am the creator, developer, and maintainer of
+"KRIMINESA-OS" (kfs-admin) and the rightful owner of the following
+official accounts and handles:
 
-* **Twitch:** [twitch.tv/kriminesa](https://www.twitch.tv/kriminesa)
-* **Steam:** [steamcommunity.com/id/iadmin](https://steamcommunity.com/id/iadmin)
-* **Battle.net:** `KRIMINESA #2897`
-* **Discogs:** [discogs.com/de/user/KRIMINESA](https://www.discogs.com/de/user/KRIMINESA)
-* **HOYOLAB:** [https://www.hoyolab.com/accountCenter/postList?id=236686246]
-* **SKPORT:**  [https://www.skport.com/profile?id=3310403104550]
-* 
-> **Account Notice:** The GitHub handle `github.com/kriminesa` is **not** under my authority. Only accounts listed above and signed with the key below are official.
+- Codeberg:   https://codeberg.org/KRIMINESA
+- GitHub:     https://github.com/KRIMINESA-at/
+- GitHub:     https://github.com/KRIMINESA (currently not under my authority; support ticket declined)
+- Twitch:     https://twitch.tv/kriminesa
+- Steam:      https://steamcommunity.com/id/iadmin
+- Battle.net: KRIMINESA #2897
+- Discogs:    https://www.discogs.com/de/user/kriminesa
+- Hoyolab:    https://www.hoyolab.com/accountCenter/postList?id=236686246
+- Skport      https://www.skport.com/profile?id=3310403104550
 
-## Public Key Fingerprint (SSH Ed25519)
-
-
+Public Key Fingerprint (SSH Ed25519):
 SHA256:C/zEpTDCzEh1TleXe0nrM9gB9WFc8jNa0znnt/puTuM kriminesa@KRIMINESA-OS
 
-This statement is cryptographically signed to prove authorship and
-account ownership across platforms.
+This statement is cryptographically signed to prove authorship,
+technical ownership, and account identity across platforms.
 ========================================================================

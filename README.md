@@ -1,10 +1,12 @@
 markdown
-# KRIMINESA-OS – Official Creator & Identity Verification
+# KRIMINESA-OS – Creator, Developer & SysAdmin Verification
 
-This repository contains the cryptographic proof of authorship for **KRIMINESA-OS / Kriminesa File System (KFS)** (`kfs-admin`) and verifies ownership of the official accounts belonging to **kriminesa**.
+Official repository and cryptographic identity proof for **kriminesa** (`kriminesa-at`) — **Developer, Creator & System Administrator (Google Cloud / GCP & VMware)** and creator of **KRIMINESA-OS / Kriminesa File System (KFS)** (`kfs-admin`).
 
-## Verified Accounts
+## Official Accounts & Profiles
 
+* **Codeberg:(`kriminesa`):** `[https://codeberg.org/KRIMINESA]`
+* **GitHub (`kriminesa-at`):** `[https://github.com/KRIMINESA-at/]`
 * **Twitch:** [twitch.tv/kriminesa](https://www.twitch.tv/kriminesa)
 * **Steam:** [steamcommunity.com/id/iadmin](https://steamcommunity.com/id/iadmin)
 * **Battle.net:** `KRIMINESA #2897`
