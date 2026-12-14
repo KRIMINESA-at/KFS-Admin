@@ -9,8 +9,8 @@ This repository contains the cryptographic proof of authorship for **KRIMINESA-O
 * **Steam:** [steamcommunity.com/id/iadmin](https://steamcommunity.com/id/iadmin)
 * **Battle.net:** `KRIMINESA #2897`
 * **Discogs:** [discogs.com/de/user/KRIMINESA](https://www.discogs.com/de/user/KRIMINESA)
-* **HOYOLAB:** [https://www.hoyolab.com/accountCenter/postList?id=236686246]
-* **SKPORT:**  [https://www.skport.com/profile?id=3310403104550]
+* **HOYOLAB:** [hoyolab.com/accountCenter/postList?id=236686246](https://www.hoyolab.com/accountCenter/postList?id=236686246)
+* **SKPORT:**  [skport.com/profile?id=3310403104550](https://www.skport.com/profile?id=3310403104550)
 * 
 > **Account Notice:** The GitHub handle `github.com/kriminesa` is **not** under my authority. Only accounts listed above and signed with the key below are official.
 
