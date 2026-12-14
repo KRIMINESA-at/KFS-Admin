@@ -1,22 +1,22 @@
-========================================================================
-CREATOR & IDENTITY VERIFICATION PROOF
-========================================================================
+markdown
+# KRIMINESA-OS – Official Creator & Identity Verification
 
-Project      KRIMINESA-OS  Kriminesa File System (KFS)
-Creator      kriminesa
-Date         2026-12-14
+This repository contains the cryptographic proof of authorship for **KRIMINESA-OS / Kriminesa File System (KFS)** (`kfs-admin`) and verifies ownership of the official accounts belonging to **kriminesa**.
 
-I hereby confirm that I am the creator and maintainer of the project
-KRIMINESA-OS (kfs-admin) and the rightful owner of the following
-online accounts and handles
+## Verified Accounts
 
-- Twitch     https://www.twitch.tv/kriminesa
-- Steam      https://www.steamcommunity.com/id/iadmin
-- Battle.net KRIMINESA #2897
-- Discogs    https://www.discogs.com/de/user/KRIMINESA
-- Repository https://github.com/kriminesa (not under my authority support is at the Moment working)
+* **Twitch:** [twitch.tv/kriminesa](https://www.twitch.tv/kriminesa)
+* **Steam:** [steamcommunity.com/id/iadmin](https://steamcommunity.com/id/iadmin)
+* **Battle.net:** `KRIMINESA #2897`
+* **Discogs:** [discogs.com/de/user/KRIMINESA](https://www.discogs.com/de/user/KRIMINESA)
+* **HOYOLAB:** [https://www.hoyolab.com/accountCenter/postList?id=236686246]
+* **SKPORT:**  [https://www.skport.com/profile?id=3310403104550]
+* 
+> **Account Notice:** The GitHub handle `github.com/kriminesa` is **not** under my authority. Only accounts listed above and signed with the key below are official.
 
-Public Key Fingerprint (GPGSSH)
+## Public Key Fingerprint (SSH Ed25519)
+
+
 SHA256:C/zEpTDCzEh1TleXe0nrM9gB9WFc8jNa0znnt/puTuM kriminesa@KRIMINESA-OS
 
 This statement is cryptographically signed to prove authorship and

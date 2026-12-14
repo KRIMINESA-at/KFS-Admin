@@ -27,6 +27,8 @@ powershell
 
 # 2. Verify the signature
 cmd /c "ssh-keygen -Y verify -f allowed_signers -I kriminesa -n file -s CREATOR_PROOF.txt.sig < CREATOR_PROOF.txt"
+cmd /c "ssh-keygen -Y verify -f allowed_signers -I kriminesa -n file -s README.md.sig < README.md"
+
 
 
 
@@ -36,6 +38,8 @@ echo "kriminesa \$(cat id_ed25519.pub)" > allowed_signers
 
 # 2. Verify the signature
 ssh-keygen -Y verify -f allowed_signers -I kriminesa -n file -s CREATOR_PROOF.txt.sig < CREATOR_PROOF.txt
+ssh-keygen -Y verify -f allowed_signers -I kriminesa -n file -s README.md.sig < README.md
+
 
 
 
