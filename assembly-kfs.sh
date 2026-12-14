@@ -148,7 +148,7 @@ set -euo pipefail
 # 1. Operational Parameters Setup
 PARTITION_INDEX="/dev/vda1"
 MOUNT_POINT="/sys/storage/secure_data"
-SYSKEY_TOKEN="kriminesa1234syskey"
+SYSKEY_TOKEN=""
 DEVCOM_CHANNEL=1
 
 echo "[+] Initializing Kriminesa File System (KFS) Connection Subsystem..."
