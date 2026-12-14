@@ -1,3 +1,4 @@
+markdown
 # KRIMINESA-OS – Official Creator & Identity Verification
 
 This repository contains the cryptographic proof of authorship for **KRIMINESA-OS / Kriminesa File System (KFS)** (`kfs-admin`) and verifies ownership of the official accounts belonging to **kriminesa**.
@@ -9,7 +10,7 @@ This repository contains the cryptographic proof of authorship for **KRIMINESA-O
 * **Battle.net:** `KRIMINESA #2897`
 * **Discogs:** [discogs.com/de/user/KRIMINESA](https://www.discogs.com/de/user/KRIMINESA)
 
-> **Account Notice:** The GitHub handle `github.com/kriminesa` is currently **not** under my authority (support is currently working on it). Only accounts listed above and signed with the key below are official.
+> **Account Notice:** The GitHub handle `github.com/kriminesa` is **not** under my authority. Only accounts listed above and signed with the key below are official.
 
 ## Public Key Fingerprint (SSH Ed25519)
 
@@ -33,6 +34,11 @@ echo "kriminesa \$(cat id_ed25519.pub)" > allowed_signers
 
 # 2. Verify the signature
 ssh-keygen -Y verify -f allowed_signers -I kriminesa -n file -s CREATOR_PROOF.txt.sig < CREATOR_PROOF.txt
+
+
+
+If the verification succeeds, the terminal will output:
+Good "file" signature for kriminesa with ED25519 key SHA256:C/zEpTDCzEh1TleXe0nrM9gB9WFc8jNa0znnt/puTuM
 
 
 
