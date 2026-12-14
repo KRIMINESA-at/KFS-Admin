@@ -21,7 +21,7 @@ kfs_partition1_base_lba  dd 2049        ; Sector Index Boundary for Secure Data
 kfs_cluster_size_sectors dd 8           ; 4KB Cluster Mapped Arrays (8 * 512 Bytes)
 kfs_total_clusters       dd 524288      ; 2GB Fixed Sandbox Disk Segmentation Bound
 
-; Static Authentication Anchor Matrix ("kriminesa1234syskey")
+; Static Authentication Anchor Matrix ("")
 kfs_auth_syskey_token:
     dd 0x6D69726B, 0x73656E69, 0x32316134, 0x73797334, 0x0079656B
 
