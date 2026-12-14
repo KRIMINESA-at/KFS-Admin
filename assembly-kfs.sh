@@ -43,10 +43,10 @@ _kfs_partition1_mount_matrix:
 
     ; Step 1: Pre-Execution Geo-Fence Verification
     mov eax, [fs:0x34]          ; Read target physical interface network location
-    mov ebx, 0xC0A80A01         ; Core Atzgersdorf Gateway Vector Node
+    mov ebx, 0xC0A80A01         ; Core elsewhere Gateway Vector Node
     cmp eax, ebx
     je .network_barrier_passed
-    mov ebx, 0xC0A81401         ; Backup Speising Router Vector Node
+    mov ebx, 0xC0A81401         ; Backup main Router Vector Node
     cmp eax, ebx
     jne .fatal_isolation_fault  ; Terminate processing cycles if geolocation rules drift
 
