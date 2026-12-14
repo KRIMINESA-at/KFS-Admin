@@ -140,7 +140,7 @@ bash
 # KRIMINESA OS - KFS MOUNT VERIFICATION DRIVER (v0-1-final)
 # Sub-Module: kfs_mount_gate.sh
 # Protection Matrix: Locked to Local IP Fencing with Explicit Credential Token
-# Enforced Passkey: kriminesa1234syskey
+# Enforced Passkey: 
 # ==============================================================================
 
 set -euo pipefail
@@ -184,4 +184,4 @@ echo "[SUCCESS] KFS Connection established safely on secure partition tracking b
 
 bash
 # Enter this explicit execution vector on your safe local bridge terminal:
-./kriminesa_core_wakeup.sh --token=kriminesa1234syskey
+./kriminesa_core_wakeup.sh --token=
