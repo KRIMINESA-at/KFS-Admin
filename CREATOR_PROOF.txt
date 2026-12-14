@@ -1,0 +1,24 @@
+========================================================================
+CREATOR & IDENTITY VERIFICATION PROOF
+========================================================================
+
+Project      KRIMINESA-OS  Kriminesa File System (KFS)
+Creator      kriminesa
+Date         2026-12-14
+
+I hereby confirm that I am the creator and maintainer of the project
+KRIMINESA-OS (kfs-admin) and the rightful owner of the following
+online accounts and handles
+
+- Twitch     https://www.twitch.tv/kriminesa
+- Steam      https://www.steamcommunity.com/id/iadmin
+- Battle.net KRIMINESA #2897
+- Discogs    https://www.discogs.com/de/user/KRIMINESA
+- Repository https://github.com/kriminesa (not under my authority support is at the Moment working)
+
+Public Key Fingerprint (GPGSSH)
+SHA256:C/zEpTDCzEh1TleXe0nrM9gB9WFc8jNa0znnt/puTuM kriminesa@KRIMINESA-OS
+
+This statement is cryptographically signed to prove authorship and
+account ownership across platforms.
+========================================================================
